@@ -1,0 +1,535 @@
+
+/* =========================================
+   CONTACT PAGE
+   Kenchanavar's Shri Digambareshwar
+========================================= */
+
+:root {
+    --contact-cream: #fff9ef;
+    --contact-beige: #f8edda;
+    --contact-brown: #543322;
+    --contact-dark: #432719;
+    --contact-gold: #b8874f;
+    --contact-text: #705b4c;
+    --contact-border: #e8d9c5;
+}
+
+body {
+    background: var(--contact-cream);
+    color: var(--contact-dark);
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+/* =========================================
+   1. NAVBAR
+========================================= */
+
+.contact-navbar {
+    padding: 12px 0;
+    background: #fffaf1;
+    box-shadow: 0 3px 15px rgba(67, 39, 25, 0.06);
+}
+
+.restaurant-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--contact-dark);
+    text-decoration: none;
+}
+
+.brand-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border: 2px solid var(--contact-gold);
+    border-radius: 50%;
+    color: var(--contact-gold);
+    font-size: 25px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.brand-text small {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.brand-text strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.brand-text span {
+    margin-top: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-navbar .nav-link {
+    margin-left: 17px;
+    color: var(--contact-dark);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-navbar .nav-link:hover,
+.contact-navbar .nav-link.contact-active {
+    color: #a65b2c;
+}
+
+.contact-navbar .nav-link.contact-active {
+    padding: 10px 18px;
+    background: var(--contact-brown);
+    border-radius: 7px;
+    color: white;
+}
+
+
+/* =========================================
+   2. CONTACT HERO
+========================================= */
+
+.contact-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 285px;
+    padding: 45px 7%;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(58, 31, 19, 0.98) 0%,
+            rgba(58, 31, 19, 0.88) 36%,
+            rgba(58, 31, 19, 0.15) 100%
+        ),
+        url("images/restaurant-interior.jpg") center 48% / cover no-repeat;
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 430px;
+    color: #fff9ef;
+}
+
+.contact-eyebrow {
+    margin-bottom: 12px;
+    color: #e6b779;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.contact-hero h1 {
+    margin-bottom: 12px;
+    color: #fff9ef;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 700;
+}
+
+.contact-hero-content > p:last-child {
+    max-width: 360px;
+    margin: 0;
+    color: #f4e6d5;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   3. FEEDBACK SECTION
+========================================= */
+
+.feedback-section {
+    padding: 55px 20px 65px;
+    background: var(--contact-cream);
+}
+
+.feedback-card {
+    position: relative;
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 45px 40px;
+    background: #fffdfb;
+    border: 1px solid #f0e5d7;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(67, 39, 25, 0.07);
+}
+
+.feedback-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    width: 72px;
+    height: 72px;
+    margin: -90px auto 15px;
+    background: #fff1dc;
+    border: 5px solid var(--contact-cream);
+    border-radius: 50%;
+    color: #a65b2c;
+    font-size: 17px;
+}
+
+.feedback-heading {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.feedback-heading h2 {
+    margin-bottom: 8px;
+    color: var(--contact-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 700;
+}
+
+.feedback-heading p {
+    margin: 0;
+    color: var(--contact-text);
+    font-size: 15px;
+}
+
+
+/* =========================================
+   4. FEEDBACK FORM FIELDS
+========================================= */
+
+.feedback-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 28px;
+}
+
+.feedback-field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.feedback-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.feedback-field label {
+    margin-bottom: 9px;
+    color: #63476a;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.feedback-field label span {
+    color: #c43e32;
+}
+
+.feedback-field input,
+.feedback-field select,
+.feedback-field textarea {
+    width: 100%;
+    padding: 12px 13px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #947b92;
+    border-radius: 0;
+    outline: none;
+    color: var(--contact-dark);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    transition: border-color 0.25s ease;
+}
+
+.feedback-field input:focus,
+.feedback-field select:focus,
+.feedback-field textarea:focus {
+    border-bottom: 2px solid #9a623d;
+    box-shadow: none;
+}
+
+.feedback-field input::placeholder,
+.feedback-field textarea::placeholder {
+    color: #aa9caa;
+}
+
+.feedback-field textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.feedback-field select {
+    cursor: pointer;
+}
+
+
+/* =========================================
+   5. SUBMIT BUTTON
+========================================= */
+
+.feedback-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.feedback-submit button {
+    padding: 14px 35px;
+    background: var(--contact-brown);
+    border: 1px solid var(--contact-brown);
+    border-radius: 8px;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.feedback-submit button span {
+    margin-right: 9px;
+}
+
+.feedback-submit button:hover {
+    background: #70452c;
+    border-color: #70452c;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   6. OUR LOCATION SECTION
+========================================= */
+
+.our-location-section {
+    padding: 65px 20px;
+    background: #f9eddb;
+}
+
+.location-information {
+    padding: 10px 15px;
+}
+
+.location-eyebrow {
+    margin-bottom: 8px;
+    color: #a47755;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.location-information h2 {
+    margin-bottom: 25px;
+    color: var(--contact-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 700;
+}
+
+.location-address {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.location-pin {
+    margin-top: 3px;
+    color: #9b572c;
+    font-size: 20px;
+}
+
+.location-address p {
+    margin: 0;
+    color: var(--contact-text);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.directions-button {
+    display: inline-block;
+    padding: 13px 22px;
+    background: transparent;
+    border: 1px solid var(--contact-brown);
+    border-radius: 7px;
+    color: var(--contact-brown);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.directions-button span {
+    margin-right: 8px;
+}
+
+.directions-button:hover {
+    background: var(--contact-brown);
+    color: white;
+}
+
+
+/* =========================================
+   7. GOOGLE MAP
+========================================= */
+
+.location-map {
+    overflow: hidden;
+    min-height: 300px;
+    background: #eadcc7;
+    border: 1px solid var(--contact-border);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(67, 39, 25, 0.08);
+}
+
+.location-map iframe {
+    display: block;
+    width: 100%;
+    min-height: 380px;
+    border: 0;
+}
+
+
+/* =========================================
+   8. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .contact-navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .contact-hero {
+        min-height: 260px;
+    }
+
+    .feedback-card {
+        padding: 50px 30px 35px;
+    }
+
+    .location-information {
+        padding: 10px 0;
+    }
+
+}
+
+
+/* =========================================
+   9. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .contact-navbar {
+        padding: 9px 0;
+    }
+
+    .brand-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 21px;
+    }
+
+    .brand-text strong {
+        font-size: 16px;
+    }
+
+    .brand-text small {
+        font-size: 10px;
+    }
+
+    .brand-text span {
+        font-size: 8px;
+    }
+
+    .contact-hero {
+        min-height: 235px;
+        padding: 35px 25px;
+        background-position: center;
+    }
+
+    .contact-hero h1 {
+        font-size: 43px;
+    }
+
+    .contact-hero-content > p:last-child {
+        font-size: 14px;
+    }
+
+    .feedback-section {
+        padding: 45px 15px 50px;
+    }
+
+    .feedback-card {
+        padding: 48px 20px 30px;
+        border-radius: 15px;
+    }
+
+    .feedback-icon {
+        width: 65px;
+        height: 65px;
+        margin-top: -82px;
+    }
+
+    .feedback-heading {
+        margin-bottom: 25px;
+    }
+
+    .feedback-heading h2 {
+        font-size: 28px;
+    }
+
+    .feedback-heading p {
+        font-size: 13px;
+    }
+
+    .feedback-fields {
+        grid-template-columns: 1fr;
+        gap: 21px;
+    }
+
+    .feedback-field.full-width {
+        grid-column: auto;
+    }
+
+    .feedback-field label {
+        font-size: 14px;
+    }
+
+    .feedback-field input,
+    .feedback-field select,
+    .feedback-field textarea {
+        font-size: 14px;
+    }
+
+    .feedback-submit button {
+        width: 100%;
+    }
+
+    .our-location-section {
+        padding: 45px 15px;
+    }
+
+    .location-information h2 {
+        font-size: 32px;
+    }
+
+    .location-address p {
+        font-size: 14px;
+    }
+
+    .location-map iframe {
+        min-height: 300px;
+    }
+
+}

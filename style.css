@@ -1,0 +1,188 @@
+
+/* =========================================
+   KENCHANAVAR'S - COMMON WEBSITE STYLES
+========================================= */
+
+/* COLOURS */
+:root {
+    --cream: #fff8ed;
+    --light-cream: #f7ead5;
+    --brown: #512d1d;
+    --dark-brown: #321b13;
+    --accent: #a65327;
+    --gold: #c58a45;
+    --text: #60483a;
+    --white: #ffffff;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* COMMON NAVIGATION */
+.restaurant-navbar {
+    width: 100%;
+    min-height: 88px;
+    padding: 10px 0;
+    background: var(--cream);
+    box-shadow: 0 3px 15px rgba(65, 39, 24, 0.09);
+    position: relative;
+    z-index: 1000;
+}
+
+.restaurant-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--brown);
+}
+
+.restaurant-brand:hover {
+    color: var(--accent);
+}
+
+.brand-emblem {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    color: var(--accent);
+    font-size: 27px;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.brand-owner {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.brand-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.brand-subtitle {
+    margin-top: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.restaurant-navbar .nav-link {
+    margin-left: 15px;
+    padding: 10px 5px;
+    color: var(--brown);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.restaurant-navbar .nav-link:hover,
+.restaurant-navbar .nav-link.active {
+    color: var(--accent);
+}
+
+.restaurant-navbar .nav-contact {
+    padding: 10px 5px;
+    border-radius: 0;
+    background: transparent;
+    color: var(--brown) !important;
+}
+
+.restaurant-navbar .nav-contact:hover {
+    background: transparent;
+    color: var(--accent) !important;
+}
+
+.navbar-toggler {
+    border: 1px solid var(--brown);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* COMMON FOOTER */
+.home-footer {
+    width: 100%;
+    background: var(--dark-brown);
+    color: var(--cream);
+}
+
+.home-footer h2 {
+    margin-bottom: 9px;
+    font-size: 21px;
+}
+
+.home-footer p {
+    margin-bottom: 6px;
+    color: #ead9c8;
+    font-size: 13px;
+}
+
+.home-footer a {
+    color: #f3c58e;
+    font-weight: 700;
+}
+
+.home-footer a:hover {
+    color: var(--white);
+}
+
+.home-footer hr {
+    border-color: rgba(255, 255, 255, 0.25);
+}
+
+/* RESPONSIVE NAVIGATION */
+@media (max-width: 991px) {
+    .restaurant-navbar .navbar-collapse {
+        padding: 15px 0;
+    }
+
+    .restaurant-navbar .nav-link {
+        margin: 3px 0;
+    }
+
+    .restaurant-navbar .nav-contact {
+        display: inline-block;
+        margin-top: 5px;
+    }
+}

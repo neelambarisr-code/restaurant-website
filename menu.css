@@ -1,0 +1,971 @@
+
+/* =========================================
+   KENCHANAVAR'S - MENU PAGE
+   Premium Traditional Restaurant Design
+========================================= */
+
+
+/* =========================================
+   1. MAIN MENU PAGE
+========================================= */
+
+.menu-page {
+    background: #fff9ef;
+    color: #432719;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   2. MENU INTRO SECTION
+========================================= */
+
+.menu-explore-section {
+    padding: 35px 20px 20px;
+    background: #f8edda;
+    text-align: center;
+}
+
+.menu-explore-content {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.menu-eyebrow {
+    margin-bottom: 12px;
+    color: #a65b2c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.menu-explore-content h1 {
+    margin-bottom: 15px;
+    color: #432719;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 55px);
+    font-weight: 800;
+}
+
+.menu-intro {
+    max-width: 650px;
+    margin: 0 auto 15px;
+    color: #705b4c;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.menu-language-note {
+    margin-bottom: 10px;
+    color: #99542e;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   3. MAIN CATEGORY BUTTONS
+========================================= */
+
+.menu-category-section {
+    padding: 10px 20px 22px;
+    background: #f8edda;
+}
+.menu-category-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.menu-category-btn {
+    padding: 12px 26px;
+    background: #eadcc7;
+    border: 1px solid transparent;
+    border-radius: 50px;
+    color: #60442f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-category-btn:hover {
+    background: #e1c8a7;
+    color: #432719;
+    transform: translateY(-2px);
+}
+
+.menu-category-btn.active {
+    background: #543322;
+    border-color: #543322;
+    color: #fff8ed;
+    box-shadow: 0 5px 15px rgba(67, 39, 25, 0.18);
+}
+
+
+/* =========================================
+   4. MAIN MENU CATEGORY CONTENT
+========================================= */
+
+.menu-items-section {
+    padding: 55px 0 85px;
+    background: #fff9ef;
+}
+
+.menu-category-content {
+    display: none;
+    animation: menuFadeIn 0.45s ease;
+}
+
+.menu-category-content.active {
+    display: block;
+}
+
+@keyframes menuFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   5. CATEGORY HEADINGS
+========================================= */
+
+.special-menu-heading {
+    max-width: 680px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.menu-section-eyebrow {
+    color: #a47755;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.special-menu-heading h2,
+.category-coming-soon h2 {
+    margin: 12px 0;
+    color: #432719;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 42px);
+    font-weight: 700;
+}
+
+.special-menu-heading p,
+.category-coming-soon p {
+    color: #78685b;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.heading-decoration {
+    margin-top: 15px;
+    color: #b28a52;
+    font-size: 25px;
+}
+
+
+/* =========================================
+   6. SPECIAL MEALS GRID
+========================================= */
+
+.special-meals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =========================================
+   7. SPECIAL MEAL CARDS
+========================================= */
+
+.special-meal-card {
+    overflow: hidden;
+    background: #fffdf9;
+    border: 1px solid #e8dccb;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(62, 44, 35, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.special-meal-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 32px rgba(62, 44, 35, 0.13);
+}
+
+.special-meal-card.featured-meal {
+    border: 1px solid #c5a16f;
+}
+
+.special-meal-card.grand-meal {
+    background: #fdf8ef;
+}
+
+
+/* =========================================
+   8. MEAL IMAGES
+========================================= */
+
+.special-meal-image {
+    position: relative;
+    width: 100%;
+    height: 245px;
+    overflow: hidden;
+    background: #f2e4d1;
+}
+
+.special-meal-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.special-meal-card:hover .special-meal-image img {
+    transform: scale(1.05);
+}
+
+.meal-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 7px 12px;
+    background: #fffaf1;
+    border-radius: 50px;
+    color: #563b2c;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.featured-label {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 8px 13px;
+    background: #9b713f;
+    border-radius: 4px;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   9. MEAL CONTENT
+========================================= */
+
+.special-meal-content {
+    padding: 25px;
+}
+
+.meal-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.meal-title-row h3 {
+    margin: 0 0 7px;
+    color: #3e2c23;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.meal-kannada {
+    margin: 0;
+    color: #947354;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.meal-subtitle {
+    display: block;
+    margin-top: 5px;
+    color: #9b713f;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.meal-price {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    background: #f5e5ca;
+    border: 1px solid #dfbd8e;
+    border-radius: 50px;
+    color: #81451f;
+    font-size: 21px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   10. MEAL DESCRIPTIONS
+========================================= */
+
+.meal-description {
+    margin: 20px 0 15px;
+    color: #75675c;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.meal-tag {
+    display: inline-block;
+    padding: 7px 13px;
+    background: #f1e7d7;
+    border-radius: 30px;
+    color: #805a37;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.unlimited-note {
+    margin: 15px 0 0;
+    padding: 12px;
+    background: #f5eee2;
+    border-left: 3px solid #a47755;
+    color: #69513c;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   11. SUBCATEGORY BUTTON CONTAINER
+========================================= */
+
+.other-category-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 1000px;
+    margin: 35px auto 45px;
+}
+
+
+/* =========================================
+   12. OTHERS BUTTONS
+========================================= */
+
+.other-category-btn {
+    padding: 11px 22px;
+    background: #f1e7d7;
+    border: 1px solid #e4d3bc;
+    border-radius: 30px;
+    color: #60442f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.other-category-btn:hover {
+    background: #e5d3bb;
+    color: #432719;
+    transform: translateY(-2px);
+}
+
+.other-category-btn.active {
+    background: #543322;
+    border-color: #543322;
+    color: #fff8ed;
+    box-shadow: 0 4px 12px rgba(67, 39, 25, 0.12);
+}
+
+
+/* =========================================
+   13. OTHERS MENU CONTENT
+========================================= */
+
+.other-menu-content {
+    display: none;
+    max-width: 1000px;
+    margin: 0 auto;
+    animation: menuFadeIn 0.4s ease;
+}
+
+.other-menu-content.active {
+    display: block;
+}
+
+
+/* =========================================
+   14. COMMON SUBCATEGORY HEADINGS
+========================================= */
+
+.other-menu-heading {
+    text-align: center;
+    margin: 35px auto 30px;
+}
+
+.other-menu-heading h2 {
+    margin: 12px 0 5px;
+    color: #432719;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.other-menu-kannada {
+    margin: 0;
+    color: #947354;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   15. TRADITIONAL DISH LIST
+========================================= */
+
+.traditional-menu-list {
+    padding: 10px 25px;
+    background: #fffaf1;
+    border: 1px solid #e8dccb;
+    border-radius: 15px;
+    box-shadow: 0 6px 22px rgba(62, 44, 35, 0.06);
+}
+
+.traditional-menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px 5px;
+    border-bottom: 1px solid #e8ddce;
+}
+
+.traditional-menu-item:last-child {
+    border-bottom: none;
+}
+
+.traditional-menu-item h3 {
+    margin: 0 0 7px;
+    color: #432719;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.traditional-menu-item p {
+    margin: 0;
+    color: #947354;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.traditional-menu-price {
+    color: #8a6035;
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   16. EMPTY CATEGORY PLACEHOLDERS
+========================================= */
+
+.category-coming-soon {
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 65px 25px;
+    background: #f8edda;
+    border: 1px solid #ead8bf;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.category-coming-soon h2 {
+    margin-top: 15px;
+}
+
+.category-coming-soon p {
+    margin: 0;
+}
+
+
+/* =========================================
+   17. ORDER SECTION
+========================================= */
+
+.menu-order-section {
+    padding: 65px 20px;
+    background: #432719;
+    color: #fff4e4;
+    text-align: center;
+}
+
+.menu-order-section > .container > p:first-child {
+    margin-bottom: 15px;
+    color: #e4b477;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.menu-order-section h2 {
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 40px);
+    line-height: 1.35;
+}
+
+.menu-order-section h2 span {
+    display: block;
+    color: #e4b477;
+}
+
+.menu-order-section a {
+    display: inline-block;
+    padding: 13px 24px;
+    border: 1px solid #e4b477;
+    border-radius: 4px;
+    color: #e4b477;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.menu-order-section a:hover {
+    background: #e4b477;
+    color: #432719;
+}
+
+.menu-delivery-note {
+    margin: 18px 0 0;
+    color: #ead9c7;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   18. CHINESE SUBCATEGORY BUTTONS
+========================================= */
+
+.chinese-category-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    max-width: 1000px;
+    margin: 35px auto 45px;
+}
+
+.chinese-category-btn {
+    padding: 12px 25px;
+    background: #eadcc7;
+    border: 1px solid #e4d3bc;
+    border-radius: 50px;
+    color: #60442f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chinese-category-btn:hover {
+    background: #e1c8a7;
+    color: #432719;
+    transform: translateY(-2px);
+}
+
+.chinese-category-btn.active {
+    background: #543322;
+    border: 1px solid #543322;
+    color: #fff8ed;
+    box-shadow: 0 5px 15px rgba(67, 39, 25, 0.15);
+}
+
+
+/* =========================================
+   19. CHINESE SUBCATEGORY CONTENT
+========================================= */
+
+.chinese-menu-content {
+    display: none;
+    max-width: 1000px;
+    margin: 0 auto;
+    animation: menuFadeIn 0.4s ease;
+}
+
+.chinese-menu-content.active {
+    display: block;
+}
+
+
+/* =========================================
+   20. NORTH INDIAN SUBCATEGORY BUTTONS
+========================================= */
+
+.north-indian-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    max-width: 1000px;
+    margin: 35px auto 45px;
+}
+
+.north-indian-category-btn {
+    padding: 12px 25px;
+    background: #eadcc7;
+    border: 1px solid #e4d3bc;
+    border-radius: 50px;
+    color: #60442f;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.north-indian-category-btn:hover {
+    background: #e1c8a7;
+    color: #432719;
+    transform: translateY(-2px);
+}
+
+.north-indian-category-btn.active {
+    background: #543322;
+    border: 1px solid #543322;
+    color: #fff8ed;
+    box-shadow: 0 5px 15px rgba(67, 39, 25, 0.15);
+}
+
+
+/* =========================================
+   21. NORTH INDIAN SUBCATEGORY CONTENT
+========================================= */
+
+.north-indian-menu-content {
+    display: none;
+    max-width: 1000px;
+    margin: 0 auto;
+    animation: menuFadeIn 0.4s ease;
+}
+
+.north-indian-menu-content.active {
+    display: block;
+}
+
+
+/* =========================================
+   22. TANDOOR PLAIN AND BUTTER PRICES
+========================================= */
+
+/* Keep both prices in separate columns */
+
+.menu-dual-price,
+.tandoor-price-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 120px;
+    min-width: 120px;
+    flex-shrink: 0;
+}
+
+.menu-dual-price span,
+.tandoor-price-heading span {
+    display: inline-block;
+    width: 55px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.menu-dual-price span {
+    color: #8a6035;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.tandoor-price-heading span {
+    color: #947354;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   23. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .special-meals-grid {
+        gap: 22px;
+    }
+
+    .special-meal-content {
+        padding: 21px;
+    }
+
+    .special-meal-image {
+        height: 220px;
+    }
+
+    .other-menu-content,
+    .chinese-menu-content,
+    .north-indian-menu-content {
+        margin: 0 15px;
+    }
+
+}
+
+
+/* =========================================
+   24. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .menu-explore-section {
+        padding: 45px 15px 30px;
+    }
+
+    .menu-explore-content h1 {
+        font-size: 37px;
+    }
+
+    .menu-intro {
+        font-size: 14px;
+    }
+
+    .menu-language-note {
+        font-size: 17px;
+    }
+
+    .menu-category-section {
+        padding: 20px 12px 25px;
+    }
+
+    .menu-category-buttons {
+        gap: 9px;
+    }
+
+    .menu-category-btn {
+        padding: 10px 17px;
+        font-size: 12px;
+    }
+
+    .menu-items-section {
+        padding: 35px 0 55px;
+    }
+
+    .special-menu-heading {
+        margin: 0 15px 30px;
+    }
+
+    .special-menu-heading h2,
+    .category-coming-soon h2 {
+        font-size: 31px;
+    }
+
+    .special-menu-heading p {
+        font-size: 13px;
+    }
+
+    .special-meals-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 0 15px;
+    }
+
+    .special-meal-image {
+        height: 220px;
+    }
+
+    .special-meal-content {
+        padding: 20px;
+    }
+
+    .meal-title-row h3 {
+        font-size: 19px;
+    }
+
+    .meal-kannada {
+        font-size: 13px;
+    }
+
+    .meal-price {
+        padding: 7px 11px;
+        font-size: 18px;
+    }
+
+    .meal-description {
+        font-size: 12px;
+    }
+
+    .other-category-buttons,
+    .chinese-category-buttons,
+    .north-indian-buttons {
+        gap: 9px;
+        margin: 25px 10px 35px;
+        padding: 0 10px;
+    }
+
+    .other-category-btn {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .chinese-category-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .north-indian-category-btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .other-menu-heading {
+        margin: 25px auto;
+    }
+
+    .other-menu-heading h2 {
+        font-size: 28px;
+    }
+
+    .other-menu-kannada {
+        font-size: 15px;
+    }
+
+    .traditional-menu-list {
+        padding: 8px 15px;
+    }
+
+    .traditional-menu-item {
+        padding: 17px 3px;
+        gap: 10px;
+    }
+
+    .traditional-menu-item h3 {
+        font-size: 15px;
+    }
+
+    .traditional-menu-item p {
+        font-size: 12px;
+    }
+
+    .traditional-menu-price {
+        font-size: 18px;
+    }
+
+    .category-coming-soon {
+        margin: 10px 15px;
+        padding: 45px 20px;
+    }
+
+    .menu-order-section {
+        padding: 50px 15px;
+    }
+
+    /* Tandoor price columns on mobile */
+
+    .menu-dual-price,
+    .tandoor-price-heading {
+        width: 110px;
+        min-width: 110px;
+        gap: 5px;
+    }
+
+    .menu-dual-price span,
+    .tandoor-price-heading span {
+        width: 52px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   25. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 380px) {
+
+    .menu-category-btn {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    .meal-title-row {
+        gap: 7px;
+    }
+
+    .meal-title-row h3 {
+        font-size: 17px;
+    }
+
+    .meal-price {
+        padding: 6px 9px;
+        font-size: 16px;
+    }
+
+    .special-meal-image {
+        height: 190px;
+    }
+
+    .other-category-btn,
+    .chinese-category-btn,
+    .north-indian-category-btn {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .traditional-menu-item h3 {
+        font-size: 14px;
+    }
+
+    .traditional-menu-price {
+        font-size: 17px;
+    }
+
+    .menu-dual-price,
+    .tandoor-price-heading {
+        width: 100px;
+        min-width: 100px;
+        gap: 3px;
+    }
+
+    .menu-dual-price span,
+    .tandoor-price-heading span {
+        width: 48px;
+        font-size: 13px;
+    }
+
+}
